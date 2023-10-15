@@ -5,3 +5,4 @@
 | `0x004` | Die Node `SessionInfo` fehlt bei der Ausgabe |
 | `0x005` | Die Node `BlockTime` fehlt bei der Node `SessionInfo` |
 | `0x006` | Die Node `Challenge` fehlt bei der Node `SessionInfo` |
+| `0x008` | `BlockTime` ist größer als `0` (Passwort mehrfach falsch eingegeben, Bruteforce-Cooldown) |
